@@ -1,0 +1,101 @@
+this._hd=this._hd||{};(function(_){var window=this;
+try{
+_.P9=[1,4];_.Y8u=class extends _.l{constructor(a){super(a)}getUrl(){return _.Ij(this,1,_.P9)}Fc(){return _.wk(this,1,_.P9)}Wc(){return _.Kj(this,1,_.P9)}};_.Q9=[1,2,3,4,5];_.R9=class extends _.l{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+var Z8u,a9u;Z8u=[3,4];_.$8u=class extends _.l{constructor(a){super(a)}};a9u=class extends _.l{constructor(a){super(a)}clearValue(){return _.Xi(this,Z8u)}getName(){return _.vg(this,1)}Cf(a){return _.ug(this,1,a)}Mh(){return _.vk(this,1)}};var b9u,c9u,f9u,d9u;b9u=/@{[A-Z_0-9]+}/;c9u=/%{[A-Z_0-9]+}/;_.e9u=function(){let a,b;return new d9u([{name:"CURRENT_URL",value:_.ov().toString()},{name:"CURRENT_TIME",value:Date.now().toString()},{name:"CURRENT_QUERY",value:(a=_.ov().get("q"))!=null?a:""},{name:"CURRENT_AUTHUSER",value:(b=_.ov().get("authuser"))!=null?b:""}])};
+_.g9u=function(a,b,c){const d=new URL(f9u(a,_.vg(b,1)));_.Bg(b,a9u,2,_.Cg()).forEach(e=>{const f=_.oj(e,1);let g="";switch(_.aj(e,Z8u)){case 3:g=f9u(a,_.Ij(e,3,Z8u));break;case 4:g=_.g9u(a,_.bh(e,_.$8u,4,Z8u),c)}e=g;if(f&&e)switch(f){case "/":d.pathname=e;break;case "#":d.hash=e;break;default:d.searchParams.append(f,e)}});return d.toString()};
+f9u=function(a,b){if(!b9u.test(b)&&!c9u.test(b))return b;if(b.length<=3)throw Error("Gv`"+b);var c=b.substring(2,b.length-1);if(!a.ka.has(c))throw Error("Hv`"+b);let d;return(d=a.ka.get(c))!=null?d:""};d9u=class{constructor(a=[]){this.ka=new Map;this.ka=a.reduce((b,c)=>{b.set(c.name,c.value);return b},new Map)}};
+}catch(e){_._DumpException(e)}
+try{
+_.tCe=_.y("HFecgf",[]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("HFecgf");
+var h9u=[1,3],i9u=class extends _.l{constructor(a){super(a)}},j9u=class extends _.l{constructor(a){super(a)}},k9u=[2,6];_.l9u=class extends _.op{static Sa(){return{}}constructor(){super();this.ka=_.e9u()}EL(){return 1}handleAction(a){if(_.aj(a,_.Q9)!==1)throw Error("Mv`"+_.l9u.name+"`"+_.aj(a,_.Q9));if(!_.bh(a,_.Y8u,1,_.Q9).getUrl()){var b=_.bh(a,_.Y8u,1,_.Q9);_.bh(b,_.$8u,4,_.P9)}a=_.bh(a,_.Y8u,1,_.Q9);a:switch(_.aj(a,_.P9)){case 4:b=this.ka;var c=_.bh(a,_.$8u,4,_.P9);b=_.g9u(b,c,b.ka);break a;case 1:b:{switch(_.aj(a,k9u)){case 2:var d=_.bh(a,j9u,2,k9u);b=new URL(a.getUrl());switch(_.sh(d,2)){case 1:b.searchParams.append("continue",
+_.ov().toString());break;case 2:var e;c=(e=_.nj(d,3))!=null?e:_.oj(d,4);e=b.searchParams;d=e.append;var f=new URL(_.ov().toString());c&&(f.searchParams.append("ptid",String(c)),f.searchParams.append("ptt",(8).toString()),f.searchParams.append("fpts",Date.now().toString()),f.searchParams.append("noiga","1"));c=f.toString();d.call(e,"continue",c)}b=b.toString();break b;case 6:f=_.bh(a,i9u,6,k9u);b=document.getElementById("YUIDDb");if(!b)throw Error("Iv");e=new _.yo(b.getAttribute("data-spl"));d=new URL(a.Wc());
+if(d.pathname!=="/setprefs")throw Error("Jv`"+d.toString());b=d.searchParams;c=b.append;c:switch(_.aj(f,h9u)){case 3:const g=_.e9u();f=_.bh(f,_.$8u,3,h9u);f=_.g9u(g,f,g.ka);break c;case 1:f=_.ov().toString();break c;default:throw Error("Lv`"+_.aj(f,h9u));}c.call(b,"prev",f);if(!_.Io(e,"sig"))throw Error("Kv");d.searchParams.append("sig",_.Io(e,"sig"));d.hostname=_.ov().toString().split("://")[1].split("/")[0];b=d.toString();break b}b=_.Ij(a,1,_.P9)}break a;default:throw Error("Nv`"+_.aj(a,_.P9));
+}c={target:"_blank"};switch(_.Tj(a,3)){case 1:c.target="_self";break;default:c.target="_blank"}_.tp(b,c)}};_.jf(_.tCe,_.l9u);
+_.u();
+}catch(e){_._DumpException(e)}
+try{
+_.yCe=_.y("yyxiGc",[_.Mp]);
+}catch(e){_._DumpException(e)}
+try{
+_.xCe=_.y("hQIH5d",[_.NYa]);
+}catch(e){_._DumpException(e)}
+try{
+_.wCe=_.y("XfW9Le",[_.Dr]);
+}catch(e){_._DumpException(e)}
+try{
+_.vCe=_.y("hdlkQc",[_.LYa]);
+}catch(e){_._DumpException(e)}
+try{
+_.uCe=_.y("FZSjO",[_.tCe]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("FZSjO");
+_.m9u=class extends _.op{static Sa(){return{service:{sjb:_.l9u}}}constructor(a){super();this.ka=new Map;this.sjb=a.service.sjb;this.ka.set(2,_.yCe);this.ka.set(4,_.wCe);this.ka.set(3,_.xCe);this.ka.set(5,_.vCe)}handle(a,b){if(_.aj(a,_.Q9)===1)this.sjb.handleAction(a);else{var c=this.ka.get(_.aj(a,_.Q9));if(!c)throw Error("Ov`"+_.aj(a,_.Q9));_.Pg(this,{service:{U2b:c}}).then(d=>d.service.U2b.handleAction(a,b))}}};_.jf(_.uCe,_.m9u);
+_.u();
+}catch(e){_._DumpException(e)}
+try{
+_.uU=class extends _.l{constructor(a){super(a)}};_.uU.prototype.rb="K7Hh0b";
+}catch(e){_._DumpException(e)}
+try{
+_.e1h=class extends _.l{constructor(a){super(a)}};_.e1h.prototype.rb="LccoZe";
+}catch(e){_._DumpException(e)}
+try{
+var F$h=class extends _.l{constructor(a){super(a)}};var G$h=class extends _.l{constructor(a){super(a)}w7(){return _.Mi(this,F$h,1)}};_.H$h=class extends _.l{constructor(a){super(a,9)}getContent(){return _.q(this,G$h,8)}setContent(a){return _.oc(this,G$h,8,a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.W4h=class extends _.l{constructor(a){super(a)}};_.X4h=class extends _.l{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.l1h=class extends _.l{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.g1h=[1,5];_.h1h=function(a){return _.Lj(a,1,_.g1h)};_.i1h=function(a){return _.Lj(a,5,_.g1h)};_.j1h=class extends _.l{constructor(a){super(a)}oa(){return _.Hj(this,1,_.g1h)}Ba(){return _.yk(this,1,_.g1h)}Aa(){return _.Hj(this,5,_.g1h)}wa(){return _.yk(this,5,_.g1h)}getVersion(){return _.uj(this,2)}};_.k1h=class extends _.l{constructor(a){super(a)}oa(){return _.q(this,_.j1h,1)}wa(){return _.uj(this,2)}};
+}catch(e){_._DumpException(e)}
+try{
+_.tU=class extends _.l{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.f1h=class extends _.l{constructor(a){super(a)}getStatus(){return _.uj(this,1)}zo(){return _.xk(this,1)}};
+}catch(e){_._DumpException(e)}
+try{
+_.I9u=function(a){return _.A(a,3)};_.J9u=function(a){return _.q(a,_.W4h,3)};_.K9u=function(a){return _.q(a,_.X4h,1)};_.L9u=class extends _.l{constructor(a){super(a)}};_.L9u.prototype.rb="mdTxac";
+}catch(e){_._DumpException(e)}
+try{
+_.Y4h=[0,_.Zk,_.D,[0,_.D,1,_.D,_.G],[0,_.Zk,-1],_.Zk,_.G,-2];_.eq[785]=_.Y4h;_.Z4h=_.pc(233,_.wq,_.X4h);_.yq[233]=_.Y4h;
+}catch(e){_._DumpException(e)}
+try{
+_.wIe=_.y("HK6Tmb",[_.vM,_.El,_.uCe]);
+}catch(e){_._DumpException(e)}
+try{
+_.eRb=[1,2];
+}catch(e){_._DumpException(e)}
+try{
+var fRb;_.Jy=function(a){var b=new fRb;return _.Vj(b,1,a)};fRb=class extends _.l{constructor(a){super(a)}h_(){return _.Yd(this,1)}};_.Ky=function(a,b){return _.fj(a,1,_.eRb,b)};_.Ly=class extends _.l{constructor(a){super(a)}};
+}catch(e){_._DumpException(e)}
+try{
+_.t("HK6Tmb");
+var N9u=!!(_.ji[41]>>28&1);var O9u=function(a){_.af(function*(){let b=!1;try{yield navigator.storage.getDirectory()}catch(d){b=!0}const c=_.I9u(_.J9u(_.K9u(a.rP)));navigator.sendBeacon(`/gen_204?ei=${google.kEI}&atyp=i&sp_pids=${c}&ct=sp_pm&cad=${b?"1":"0"}`,"")})},P9u=function(a){switch(a){case 1:return 1;case 2:return 2;case 3:return 0;default:return 0}},Q9u=function(a,b){const c=b.data;_.I9u(_.J9u(_.K9u(a.rP)));if(c.rQa&&_.pf(c.rQa,"ved"))return c.rQa;b=b.targetElement.el();if(_.pf(b,"ved"))return b;switch(c.JJ){case 1:return a.Ka("V1KDJb").el();
+case 2:return a.Ka("vnjJrc").el();default:return a.Ga().el()}},R9u=class extends _.Ng{static Sa(){return{controller:{nx:{jsname:"bRRVV",ctor:_.cX}},service:{Ob:_.Qv,oy:_.m9u},jsdata:{rP:_.L9u}}}constructor(a){super(a.Qa);this.ka=a.controller.nx;this.Ob=a.service.Ob;this.oy=a.service.oy;this.rP=a.jsdata.rP;this.uc=null;N9u&&O9u(this)}wa(a){switch(a.data.dgdt){case 1:case 4:case 2:case 3:var b=_.K9u(this.rP);b=_.mh(b,6,P9u(2));b=_.je(b,4);b=_.Iv(new _.zq,(new _.wq).ka(_.Z4h,b));_.Fq(_.Ptb(_.Cq(this.Ob.ka(),
+Q9u(this,a)),this.Ga().el()),b).log(!0)}this.Ga().hide()}oa(a){const b=a.data;if(b.JJ!==3&&!b.h$a){const d=a.data;if(d.JJ!==4){var c=_.K9u(this.rP).clone();c=_.mh(c,6,P9u(d.JJ));c=_.je(c,4);c=_.Iv(new _.zq,(new _.wq).ka(_.Z4h,c));_.Fq(_.Cq(this.Ob.ka(),Q9u(this,a)),c).log(!0)}}switch(a.data.JJ){case 1:this.ka.recordAccept();break;case 2:this.ka.recordDismissal();break;case 4:this.ka.Aa();break;case 3:this.ka.Ba();break;default:_.I9u(_.J9u(_.K9u(this.rP)))}if(b.oxa)try{this.oy.handle(b.oxa,_.q(this.rP,
+_.H$h,3))}catch(d){}b.oxa&&_.rh(b.oxa,6)||(this.Ga().hide(),_.Ptb(this.Ob.ka(),this.Ga().el()).log(!0),b.JJ===2&&(a=_.Ky(new _.Ly,_.Jy(Number(_.I9u(_.J9u(_.K9u(this.rP)))))),_.ng(document,"ZUAQIc",{zt:a})))}Aa(){var a=_.K9u(this.rP);a=_.je(a,4);a=_.Iv(new _.zq,(new _.wq).ka(_.Z4h,a));_.Fq(_.Jdb(this.Ob.ka(),this.Ga().el()),a).log(!0);let b;((b=_.q(this.rP,_.H$h,3))==null?void 0:_.uj(b,6))===2&&this.ka.recordImpression();_.Vx(new _.OHb,"pbrt")}};R9u.prototype.$wa$nl3Tdb=function(){return this.Aa};
+R9u.prototype.$wa$uRTk8e=function(){return this.oa};R9u.prototype.$wa$MHnLye=function(){return this.wa};_.dt(_.wIe,R9u);
+_.u();
+}catch(e){_._DumpException(e)}
+try{
+_.S9u=class extends _.l{constructor(a){super(a)}};_.S9u.prototype.rb="fXexJ";
+}catch(e){_._DumpException(e)}
+try{
+_.bSe=_.y("Jlf2lc",[]);
+}catch(e){_._DumpException(e)}
+try{
+_.t("Jlf2lc");
+var T9u=class extends _.Ng{static Sa(){return{jsdata:{Tra:_.S9u}}}constructor(a){super(a.Qa);this.Tra=a.jsdata.Tra}ka(){this.trigger("dBhwS");this.trigger("loREK",{oxa:_.q(this.Tra,_.R9,2),JJ:_.uj(this.Tra,1)})}};T9u.prototype.$wa$UEmoBd=function(){return this.ka};_.dt(_.bSe,T9u);
+_.u();
+}catch(e){_._DumpException(e)}
+})(this._hd);
+// Google Inc.

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us Form</title>
+</head>
+<body style="margin:20px;">
+
+  <h2>Contact Us</h2>
+
+  <!-- Contact Us Form inside table -->
+  <form>
+    <table border="1" width="50%" cellspacing="0" cellpadding="10">
+      <tr>
+        <th align="left">Name:</th>
+        <td><input type="text" name="name" required /></td>
+      </tr>
+
+      <tr>
+        <th align="left">Email:</th>
+        <td><input type="email" name="email" required /></td>
+      </tr>
+
+      <tr>
+        <th align="left">Phone:</th>
+        <td><input type="tel" name="phone" required /></td>
+      </tr>
+
+      <tr>
+        <th align="left">Date of Birth:</th>
+        <td> <input type="date" name="dob" /></td>
+      </tr>
+
+       <tr>
+        <th align="left">Roll:</th>
+        <td> <input type="number" name="dob" /></td>
+      </tr>
+
+      <tr>
+        <th align="left">Subject:</th>
+        <td>
+          <select name="subject">
+            <option value="">-- Select --</option>
+            <option value="general">General Inquiry</option>
+            <option value="support">Support</option>
+            <option value="feedback">Feedback</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <th align="left">Message:</th>
+        <td><textarea name="message" rows="4" cols="30"></textarea></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+
+</body>
+</html>
